@@ -2,6 +2,13 @@
 #+startup: overview
 #+setupfile: wood.setup
 
+* Backyard pergola
+Date: 30 Nov 2026
+
+https://live.staticflickr.com/65535/55694264306_ed1ff2aef1_b.jpg
+
+Desc: Backyard pergola made from H3 treated MGP10 pine. Materials: 2x300x300x300 corner and 1x400x400x400 center concrete footings, Pryda post stirrups, 135x135 posts, 2x290x45 3600 long beams, 190x45 3600 long rafters @ 550 centres, 2x240x45 3600 long waler beams fixed with M10 masonry anchors, 5x45x70 battens (290 beam forms lip and acts as end batten). Primed with 2 coats Taubmans 3in1, posts painted in 2 coats Dulux Aquanamel "Wilderness", roofing painted in 2 coats Taubmans All Weather "Tailored Linen". The initial post lengths were set using a laser level to determine difference in footing heights, but ended up being very out of level. The post notches has to be adjusted and beams jacked down to "visual level" with the aid of a string line level. In the future definitely recomend the simple+cheap string line level.
+
 * Pikler triangle
 Date: 24 Dec 2024
 
